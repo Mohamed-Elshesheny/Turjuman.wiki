@@ -1,4 +1,4 @@
-Welcome to the Turjuman wiki!
+
 Turjuman - Translation Application
 Turjuman is a dynamic and user-friendly translation application that allows users to translate text
 between different languages, save translations, and optionally mark them as favorites. The
